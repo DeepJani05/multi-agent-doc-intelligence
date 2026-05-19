@@ -2,7 +2,7 @@
 
 > A production-grade, 4-agent LangGraph orchestration on Azure that ingests, classifies, extracts, validates, and loads structured + unstructured business documents — with hybrid RAG, FastAPI serving, and full CI/CD.
 
-[![CI](https://github.com/<your-handle>/multi-agent-doc-intelligence/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
+
 [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/)
 [![Azure](https://img.shields.io/badge/cloud-Azure-0078D4.svg)](https://azure.microsoft.com/)
 
