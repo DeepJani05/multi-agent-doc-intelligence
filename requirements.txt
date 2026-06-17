@@ -23,7 +23,7 @@ azure-core==1.32.0
 pyodbc==5.2.0
 
 # --- Document parsing ---
-pypdf==5.1.0
+pypdf==6.13.0
 
 # --- ML ---
 scikit-learn==1.5.2
