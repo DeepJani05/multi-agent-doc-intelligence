@@ -1,6 +1,6 @@
 # --- Core LLM stack ---
 langchain==0.3.7
-langchain-openai==0.2.8
+langchain-openai==1.1.14
 langgraph==0.2.50
 openai==1.54.4
 
